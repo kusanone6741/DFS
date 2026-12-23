@@ -20,7 +20,7 @@ _RAWが素のfpsで黄色の文字が合成後のfps_
 ### 動作環境
 
 - 4コア以上の高速なCPU
-- NVIDIA GeForce GTX 1050以上又はRTX20シリーズ以降のGPUもしくはAMD Radeon RX Vega以上又はVega系統のiGpuもしくはIntel UHD graphics 610以上のiGPU
+- NVIDIA GeForce GTX 1050以上又はRTX20シリーズ以降のGPUもしくはAMD Radeon RX Vega以上のGPU又はVega系統のiGPUもしくはIntel UHD graphics 610以上のiGPU
 
 > それ以外でも動作するかも
 
