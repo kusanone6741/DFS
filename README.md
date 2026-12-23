@@ -1,4 +1,4 @@
-# DFS _depth frame synthesizer_
+# _depth frame synthesizer_
 
 合成するフレームを作りfpsを大幅に向上させます。
 ---
