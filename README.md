@@ -33,4 +33,15 @@ _理論値のfpsを出している様子_
 ### 操作方法
 
 初期設定はF9でフレーム合成のオンオフ、F10で設定です。
+
+### ダウンロード
+
+[DFS_X1](https://github.com/kusanone6741/DFS/releases/tag/DFS)
+
+### 改変元
+
+[frameGen](https://github.com/Screamix1/FrameGen)
+
+
+
   
